@@ -1,0 +1,1 @@
+Because a package cannot access `buildStyleInterpolator`, the hack will be no working, refer to [facebook/react-native/pull/4093](https://github.com/facebook/react-native/pull/4093), this feature / bug needs to be fixed in branch. Or you can follow the file changes in the Pull Request to finish the hack.
